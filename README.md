@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aditya00801/leetcode-Problem/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/aditya00801/leetcode-Problem/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/aditya00801/leetcode-Problem/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
+| [3894-traffic-signal-color](https://github.com/aditya00801/leetcode-Problem/tree/master/3894-traffic-signal-color) |
 ## Segment Tree
 |  |
 | ------- |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1929-concatenation-of-array](https://github.com/aditya00801/leetcode-Problem/tree/main/1929-concatenation-of-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aditya00801/leetcode-Problem/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/aditya00801/leetcode-Problem/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
+| [3894-traffic-signal-color](https://github.com/aditya00801/leetcode-Problem/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -402,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2029-stone-game-ix](https://github.com/aditya00801/leetcode-Problem/tree/main/2029-stone-game-ix/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/aditya00801/leetcode-Problem/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/aditya00801/leetcode-Problem/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/aditya00801/leetcode-Problem/tree/master/3894-traffic-signal-color) |
 ## Minimax
 |  |
 | ------- |
